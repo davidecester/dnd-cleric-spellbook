@@ -355,3 +355,5 @@ html.scroll-locked,html.scroll-locked body{overflow:hidden}
 .caster-line{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 0 10px;margin-bottom:12px;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}
 .caster-line b{color:var(--ink);font:600 18px/1 var(--serif);font-variant-numeric:lining-nums tabular-nums}
 .slot-table td.dc{color:var(--gold-ink);font-weight:600}
+.level-empty{padding:12px 18px;color:var(--muted);font-size:14.5px}
+.dc-hint{margin-top:8px}
