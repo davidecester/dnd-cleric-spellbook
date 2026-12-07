@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Standalone D&D 3.5 Cleric spellbook for Caelian Vàel (Aasimar cleric; default domains Earth + Balance, changeable in settings). Plain HTML/CSS/JS, no build step, no dependencies. See `README.md` for features.
+Standalone D&D 3.5 Cleric spellbook for Caelian Vàel (Aasimar cleric; default domains Earth + Balance, changeable in settings). Plain HTML/CSS/JS, no build step, no dependencies. See `README.md` for features and `STATE.md` for where things stand now (current character, recent PRs, open questions).
 
 ## Layout
 
@@ -28,12 +28,22 @@ Tell the user when it's time to start a new session, and give them a prompt to p
 
 Suggest it at a natural break (after a merge, or before starting the new topic), not in the middle of an unfinished change. First make sure the work is safe: committed, pushed, and the PR merged or its state stated.
 
-The handoff prompt goes in a code block so it's easy to copy, and contains:
+The handoff prompt goes in a code block so it's easy to copy. Keep it short, because `STATE.md` carries the details:
 
-- one line on what the project is (point to `CLAUDE.md` and `README.md` rather than repeating them);
-- what was just finished (PR numbers, merged or not);
-- the open task or next topic, with any decisions the user already made and anything left undecided;
-- branches kept for later, if any.
+- one line on the project, telling the new session to read `CLAUDE.md`, `README.md` and `STATE.md` first;
+- the next topic, with any decisions the user made about it that aren't in `STATE.md` yet.
+
+## Keeping STATE.md current
+
+`STATE.md` is the project's memory between sessions. In every PR, update it as part of the change:
+
+- "Character now": level, ability scores, domains, if they changed;
+- "Recent work": add the PR with a short description and keep only the last few there;
+- "History": add one line for the PR (number, merge date, what changed). Never remove or merge History lines, so it always shows everything that was done. Add the merge date on the next branch if it wasn't known yet;
+- "Decisions to remember": choices the user made that aren't rules in `CLAUDE.md` (rules go in `CLAUDE.md`, not here);
+- "Open / undecided" and "Branches kept for later".
+
+Don't repeat `CLAUDE.md` or `README.md` there. Update the "Last updated" line. If a PR is closed without merging, mark it "closed, not merged" in History on the next branch.
 
 ## Checks before every commit
 
