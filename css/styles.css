@@ -137,8 +137,6 @@ aside{display:grid;gap:18px}
 .summarycard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px}
 .summarycard b{display:block;font:600 26px/1.1 var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
 .summarycard span{display:block;color:var(--muted);font-size:14.5px;margin-top:4px}
-.dc-panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;margin:18px 0}
-.dc-panel h3{font-size:18px;margin:0 0 12px}
 .dc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
 .dc-item{display:flex;flex-direction:column;gap:4px;padding:10px 12px;border-radius:var(--r-sm);background:var(--sunken)}
 .dc-item span{color:var(--muted);font-size:14.5px}
@@ -303,9 +301,7 @@ h1,h2,h3,.levelhead strong,.summarycard b,.dc-item b,.slotcard .used{font-weight
 /* Scroll lock while the spell sheet or mobile drawer is open */
 html.scroll-locked,html.scroll-locked body{overflow:hidden}
 .sheet,.mobile-tools-drawer{overscroll-behavior:contain}
-.slotcard .slot-sub{font-size:13.5px;margin-top:2px}
 .slotcard.spent{opacity:.6}
-.slotcard .used.empty-level{font-size:16px;color:var(--muted)}
 /* Keep the Mark used button the same height as the steppers, which shrink to 30px buttons on small phones */
 @media (max-width:420px){.cast-toggle{min-height:36px}}
 /* Prepared Today: New day reset right above the spell list */
@@ -334,7 +330,6 @@ html.scroll-locked,html.scroll-locked body{overflow:hidden}
 .more[open] .more-hide{display:inline}
 .more-body{padding-top:6px}
 .more-body>.summarygrid{margin-top:8px}
-.more-body>.dc-panel:first-child{margin-top:8px}
 .innate-card .more-body p{margin:0 0 8px}
 .slotline small{color:var(--muted);font-size:13.5px;margin-left:6px}
 .slot-table-wrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:14px 16px;margin:0 0 18px}
