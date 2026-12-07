@@ -5,7 +5,7 @@ A responsive, standalone D&D 3.5 Cleric spellbook for Caelian Vàel, an Aasimar 
 ## Features
 
 - Full stat blocks for every spell (casting time, range, target, duration, save, spell resistance, components), plus a quick summary and a full description in plain language. The rules reference link is kept on each card for edge cases.
-- Preparation tracking with Cleric and domain slots, calculated from Cleric level and Wisdom, and spell save DCs by level.
+- Preparation tracking with Cleric and domain slots, calculated from Cleric level and Wisdom, and spell save DCs by level. Each spell level header shows how many spells are prepared against the cap (e.g. "2 / 6 cleric" on the Cleric tab, "0 / 1 domain" on a domain tab, both on Prepared Today); it turns gold when full and red when over, and reads "Can’t prepare yet" for levels the character can't reach.
 - Domain settings: swap either domain, or add an optional third, from Nature, Magic, Balance, Earth, Law, Good, Protection and Inquisition. Tabs, colours, domain powers and preparation follow the choice. A third domain is not standard for a plain cleric; the settings say so, and it still uses the one domain slot per spell level.
 - Innate spells: racial spell-like abilities, cast like spells (default: Aasimar *daylight* 1/day). Choose the spell, uses per day, and a note in Character settings.
 - Domain powers for each chosen domain, e.g. the Balance power (1/day, add Wisdom modifier to AC for 1 round per cleric level) or the Earth power (3 + Charisma modifier uses per day). Values update from Cleric level, Wisdom and Charisma.
