@@ -352,3 +352,6 @@ html.scroll-locked,html.scroll-locked body{overflow:hidden}
 .slot-table-wrap .dc-item{padding:8px 10px;gap:3px}
 .slot-table-wrap .dc-item span{font-size:13px}
 .slot-table-wrap .dc-item b{font-size:18px}
+.caster-line{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 0 10px;margin-bottom:12px;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}
+.caster-line b{color:var(--ink);font:600 18px/1 var(--serif);font-variant-numeric:lining-nums tabular-nums}
+.slot-table td.dc{color:var(--gold-ink);font-weight:600}
