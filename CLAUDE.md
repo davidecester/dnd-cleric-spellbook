@@ -17,6 +17,23 @@ Standalone D&D 3.5 Cleric spellbook for Caelian Vàel (Aasimar cleric; default d
 - Keep a branch only when the user says so: an update they don't want merged, one kept for a later decision, or one exploring a different direction. It keeps its original name. Say in its PR which of these it is and why it's kept.
 - Write commit messages that state exactly what changed (e.g. which values were corrected).
 
+## Starting a new session
+
+Tell the user when it's time to start a new session, and give them a prompt to paste into it. Do this when:
+
+- the user moves on to a topic unrelated to the current work (e.g. from UI layout to a new domain's spells);
+- the conversation is long: it has already been compacted/summarized once, or it covers several merged PRs;
+- you notice you are re-reading files or losing track of earlier decisions.
+
+Suggest it at a natural break (after a merge, or before starting the new topic), not in the middle of an unfinished change. First make sure the work is safe: committed, pushed, and the PR merged or its state stated.
+
+The handoff prompt goes in a code block so it's easy to copy, and contains:
+
+- one line on what the project is (point to `CLAUDE.md` and `README.md` rather than repeating them);
+- what was just finished (PR numbers, merged or not);
+- the open task or next topic, with any decisions the user already made and anything left undecided;
+- branches kept for later, if any.
+
 ## Checks before every commit
 
 - Run `node --check js/app.js` and `node --check js/spells.js`.
