@@ -320,6 +320,8 @@ html.scroll-locked,html.scroll-locked body{overflow:hidden}
 .today-head+.level,.today-head+.empty{margin-top:0}
 #todayInnate>.slotgrid:last-child,#todayDomain>.slotgrid:last-child{margin-bottom:0}
 .summarygrid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.summarygrid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.summarycard small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
 .more{margin-top:10px}
 .more>summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;color:var(--muted);font-size:14.5px;font-weight:600;padding:6px 4px;border-radius:var(--r-md)}
 .more>summary::-webkit-details-marker{display:none}
