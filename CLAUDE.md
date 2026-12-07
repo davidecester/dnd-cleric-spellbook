@@ -24,6 +24,7 @@ Tell the user when it's time to start a new session, and give them a prompt to p
 - the user moves on to a topic unrelated to the current work (e.g. from UI layout to a new domain's spells);
 - the conversation is long: it has already been compacted/summarized once, or it covers several merged PRs;
 - you notice you are re-reading files or losing track of earlier decisions.
+- the user reports `/context` usage above **65%** (Claude can't see the context size itself; the user checks it with `/context` and shares the number). Suggest it right away, even mid-topic, as soon as the current change is committed and pushed. If the conversation is clearly long and the user hasn't checked in a while, ask them to run `/context`.
 
 Suggest it at a natural break (after a merge, or before starting the new topic), not in the middle of an unfinished change. First make sure the work is safe: committed, pushed, and the PR merged or its state stated.
 
