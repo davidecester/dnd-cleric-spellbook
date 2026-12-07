@@ -67,6 +67,8 @@ main{max-width:1280px;margin:22px auto 40px;padding:0 20px}
 .count{color:var(--muted);font-size:14px;font-family:var(--sans);font-weight:400;text-align:right}
 .cap{color:var(--ink);font-weight:600;white-space:nowrap}
 .cap.full{color:var(--gold-ink)}
+.cap.dom{color:var(--dom)}
+.cap.dom-empty{color:var(--muted)}
 .cap.over{color:var(--red)}
 .cap.none{color:var(--muted);font-weight:450}
 .spellrow{position:relative;display:grid;grid-template-columns:32px minmax(0,1fr) 40px;gap:12px;align-items:center;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line);cursor:pointer}
