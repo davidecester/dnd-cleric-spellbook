@@ -335,12 +335,16 @@ html.scroll-locked,html.scroll-locked body{overflow:hidden}
 .slotline small{color:var(--muted);font-size:13.5px;margin-left:6px}
 .slot-table-wrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:14px 16px;margin:0 0 18px}
 .slot-table{width:100%;border-collapse:collapse;font-variant-numeric:lining-nums tabular-nums}
-.slot-table caption{text-align:left;font:600 18px/1.2 var(--serif);color:var(--ink);margin-bottom:8px}
+.slot-table-wrap h3{font-size:18px;margin:0 0 12px}
+.slot-table-wrap .more-body{padding-top:2px}
 .slot-table th,.slot-table td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}
 .slot-table th:first-child{text-align:left;padding-left:0}
 .slot-table td:last-child,.slot-table th:last-child{padding-right:0}
 .slot-table thead th{color:var(--muted);font-weight:450;font-size:13.5px}
 .slot-table tbody th{font-weight:600;color:var(--ink)}
 .slot-table tbody tr:last-child>*{border-bottom:0}
-.slot-table td.dc{color:var(--gold-ink);font-weight:600}
 .slot-table-note{margin:10px 0 0;color:var(--muted);font-size:13.5px}
+.slot-table-wrap .dc-grid{grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:6px}
+.slot-table-wrap .dc-item{padding:8px 10px;gap:3px}
+.slot-table-wrap .dc-item span{font-size:13px}
+.slot-table-wrap .dc-item b{font-size:18px}
