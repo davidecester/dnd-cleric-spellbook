@@ -63,8 +63,14 @@ main{max-width:1280px;margin:22px auto 40px;padding:0 20px}
 .levels{display:grid;gap:18px;align-content:start}
 .level{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
 .levelhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:13px 18px;border-bottom:1px solid var(--line)}
-.levelhead strong{font:600 20px/1.2 var(--serif);color:var(--ink)}
-.count{color:var(--muted);font-size:14px;font-family:var(--sans);font-weight:400}
+.levelhead strong{font:600 20px/1.2 var(--serif);color:var(--ink);white-space:nowrap}
+.count{color:var(--muted);font-size:14px;font-family:var(--sans);font-weight:400;text-align:right}
+.cap{color:var(--ink);font-weight:600;white-space:nowrap}
+.cap.full{color:var(--gold-ink)}
+.cap.dom{color:var(--dom)}
+.cap.dom-empty{color:var(--muted)}
+.cap.over{color:var(--red)}
+.cap.none{color:var(--muted);font-weight:450}
 .spellrow{position:relative;display:grid;grid-template-columns:32px minmax(0,1fr) 40px;gap:12px;align-items:center;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line);cursor:pointer}
 .spellrow:last-child{border-bottom:0}
 .spellrow:hover{background:var(--surface-2)}
@@ -131,8 +137,6 @@ aside{display:grid;gap:18px}
 .summarycard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px}
 .summarycard b{display:block;font:600 26px/1.1 var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
 .summarycard span{display:block;color:var(--muted);font-size:14.5px;margin-top:4px}
-.dc-panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;margin:18px 0}
-.dc-panel h3{font-size:18px;margin:0 0 12px}
 .dc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
 .dc-item{display:flex;flex-direction:column;gap:4px;padding:10px 12px;border-radius:var(--r-sm);background:var(--sunken)}
 .dc-item span{color:var(--muted);font-size:14.5px}
@@ -297,9 +301,7 @@ h1,h2,h3,.levelhead strong,.summarycard b,.dc-item b,.slotcard .used{font-weight
 /* Scroll lock while the spell sheet or mobile drawer is open */
 html.scroll-locked,html.scroll-locked body{overflow:hidden}
 .sheet,.mobile-tools-drawer{overscroll-behavior:contain}
-.slotcard .slot-sub{font-size:13.5px;margin-top:2px}
 .slotcard.spent{opacity:.6}
-.slotcard .used.empty-level{font-size:16px;color:var(--muted)}
 /* Keep the Mark used button the same height as the steppers, which shrink to 30px buttons on small phones */
 @media (max-width:420px){.cast-toggle{min-height:36px}}
 /* Prepared Today: New day reset right above the spell list */
@@ -316,6 +318,8 @@ html.scroll-locked,html.scroll-locked body{overflow:hidden}
 .today-head+.level,.today-head+.empty{margin-top:0}
 #todayInnate>.slotgrid:last-child,#todayDomain>.slotgrid:last-child{margin-bottom:0}
 .summarygrid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.summarygrid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.summarycard small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
 .more{margin-top:10px}
 .more>summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;color:var(--muted);font-size:14.5px;font-weight:600;padding:6px 4px;border-radius:var(--r-md)}
 .more>summary::-webkit-details-marker{display:none}
@@ -326,5 +330,25 @@ html.scroll-locked,html.scroll-locked body{overflow:hidden}
 .more[open] .more-hide{display:inline}
 .more-body{padding-top:6px}
 .more-body>.summarygrid{margin-top:8px}
-.more-body>.dc-panel:first-child{margin-top:8px}
 .innate-card .more-body p{margin:0 0 8px}
+.slotline small{color:var(--muted);font-size:13.5px;margin-left:6px}
+.slot-table-wrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:14px 16px;margin:0 0 18px}
+.slot-table{width:100%;border-collapse:collapse;font-variant-numeric:lining-nums tabular-nums}
+.slot-table-wrap h3{font-size:18px;margin:0 0 12px}
+.slot-table-wrap .more-body{padding-top:2px}
+.slot-table th,.slot-table td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}
+.slot-table th:first-child{text-align:left;padding-left:0}
+.slot-table td:last-child,.slot-table th:last-child{padding-right:0}
+.slot-table thead th{color:var(--muted);font-weight:450;font-size:13.5px}
+.slot-table tbody th{font-weight:600;color:var(--ink)}
+.slot-table tbody tr:last-child>*{border-bottom:0}
+.slot-table-note{margin:10px 0 0;color:var(--muted);font-size:13.5px}
+.slot-table-wrap .dc-grid{grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:6px}
+.slot-table-wrap .dc-item{padding:8px 10px;gap:3px}
+.slot-table-wrap .dc-item span{font-size:13px}
+.slot-table-wrap .dc-item b{font-size:18px}
+.caster-line{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 0 10px;margin-bottom:12px;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}
+.caster-line b{color:var(--ink);font:600 18px/1 var(--serif);font-variant-numeric:lining-nums tabular-nums}
+.slot-table td.dc{color:var(--gold-ink);font-weight:600}
+.level-empty{padding:12px 18px;color:var(--muted);font-size:14.5px}
+.dc-hint{margin-top:8px}
