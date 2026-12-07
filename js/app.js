@@ -335,9 +335,9 @@ const BUILTIN_POWERS={
  "magic-power":{name:"Magic domain power",passive:true,source:"Magic domain granted power · Player’s Handbook p. 187",effect:()=>`Always active: use spell completion and spell trigger items (scrolls, wands, staffs) as a wizard of level ${Math.max(1,Math.floor(characterLevel()/2))} (half your cleric level, minimum 1st).`}
 };
 let tab="cleric", selected=null;
-let state={prepared:[],favorites:[],character:{level:6,wisdom:23,charisma:14},domains:DEFAULT_DOMAINS.slice(),innate:null,innateUsed:{},cast:{}};
+let state={prepared:[],favorites:[],character:{level:7,wisdom:23,charisma:14},domains:DEFAULT_DOMAINS.slice(),innate:null,innateUsed:{},cast:{}};
 try { const saved=window.localStorage.getItem("caelianSpellbook"); if(saved) state={...state,...JSON.parse(saved)}; } catch(e) {}
-state.prepared=Array.isArray(state.prepared)?state.prepared:[]; state.favorites=Array.isArray(state.favorites)?state.favorites:[]; state.character={...{level:6,wisdom:23,charisma:14},...(state.character||{})};
+state.prepared=Array.isArray(state.prepared)?state.prepared:[]; state.favorites=Array.isArray(state.favorites)?state.favorites:[]; state.character={...{level:7,wisdom:23,charisma:14},...(state.character||{})};
 state.domains=validDomains(state.domains);
 state.prepared=state.prepared.filter(k=>isActiveSource(k.split("|")[0]));
 state.favorites=state.favorites.filter(k=>{const src=k.split("|")[0];return src==="cleric"||DOMAINS[src];});
