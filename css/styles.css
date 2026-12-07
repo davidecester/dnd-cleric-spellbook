@@ -63,7 +63,7 @@ main{max-width:1280px;margin:22px auto 40px;padding:0 20px}
 .levels{display:grid;gap:18px;align-content:start}
 .level{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
 .levelhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:13px 18px;border-bottom:1px solid var(--line)}
-.levelhead strong{font:600 20px/1.2 var(--serif);color:var(--ink)}
+.levelhead strong{font:600 20px/1.2 var(--serif);color:var(--ink);white-space:nowrap}
 .count{color:var(--muted);font-size:14px;font-family:var(--sans);font-weight:400;text-align:right}
 .cap{color:var(--ink);font-weight:600;white-space:nowrap}
 .cap.full{color:var(--gold-ink)}
@@ -332,3 +332,15 @@ html.scroll-locked,html.scroll-locked body{overflow:hidden}
 .more-body>.summarygrid{margin-top:8px}
 .more-body>.dc-panel:first-child{margin-top:8px}
 .innate-card .more-body p{margin:0 0 8px}
+.slotline small{color:var(--muted);font-size:13.5px;margin-left:6px}
+.slot-table-wrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:14px 16px;margin:0 0 18px}
+.slot-table{width:100%;border-collapse:collapse;font-variant-numeric:lining-nums tabular-nums}
+.slot-table caption{text-align:left;font:600 18px/1.2 var(--serif);color:var(--ink);margin-bottom:8px}
+.slot-table th,.slot-table td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}
+.slot-table th:first-child{text-align:left;padding-left:0}
+.slot-table td:last-child,.slot-table th:last-child{padding-right:0}
+.slot-table thead th{color:var(--muted);font-weight:450;font-size:13.5px}
+.slot-table tbody th{font-weight:600;color:var(--ink)}
+.slot-table tbody tr:last-child>*{border-bottom:0}
+.slot-table td.dc{color:var(--gold-ink);font-weight:600}
+.slot-table-note{margin:10px 0 0;color:var(--muted);font-size:13.5px}
