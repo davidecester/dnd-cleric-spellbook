@@ -38,11 +38,12 @@ The handoff prompt goes in a code block so it's easy to copy. Keep it short, bec
 `STATE.md` is the project's memory between sessions. In every PR, update it as part of the change:
 
 - "Character now": level, ability scores, domains, if they changed;
-- "Recent work": add the PR (number and one line); fold older entries together so the list stays short;
+- "Recent work": add the PR with a short description and keep only the last few there;
+- "History": add one line for the PR (number, merge date, what changed). Never remove or merge History lines, so it always shows everything that was done. Add the merge date on the next branch if it wasn't known yet;
 - "Decisions to remember": choices the user made that aren't rules in `CLAUDE.md` (rules go in `CLAUDE.md`, not here);
 - "Open / undecided" and "Branches kept for later".
 
-Don't repeat `CLAUDE.md` or `README.md` there. Update the "Last updated" line. If a PR is closed without merging, fix the entry on the next branch.
+Don't repeat `CLAUDE.md` or `README.md` there. Update the "Last updated" line. If a PR is closed without merging, mark it "closed, not merged" in History on the next branch.
 
 ## Checks before every commit
 
