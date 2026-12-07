@@ -2,7 +2,7 @@
 
 Where the project stands right now, so a new session can pick up without a long handoff prompt. Rules live in `CLAUDE.md`, features in `README.md`; this file only holds the current state, recent work and open questions. Update it in every PR.
 
-_Last updated: 2026-12-07 (PR #26)_
+_Last updated: 2026-12-07 (PR #27)_
 
 ## Character now
 
@@ -14,6 +14,7 @@ _Last updated: 2026-12-07 (PR #26)_
 
 The last few PRs in more detail. Every PR is listed in "History" below.
 
+- #27: #26 merge date in History; handoff prompt must be ready to send (ask the next topic first, no placeholders) and name a descriptive branch.
 - #26: this file (with the full history) and the `CLAUDE.md` rule to keep it updated.
 - #25: `CLAUDE.md` rule to suggest a new session with a handoff prompt (topic change, long conversation, or `/context` above 65%).
 - #24: prepare caps on every spell level header; Prepared Today reworked (Spell DCs & slots panel with caster level, DC hint and Show more slot table; list headers show prepared/max in red while slots are empty, still-to-cast/max once full; domain slot in its domain colour; uncastable spells under "Can't cast · remove").
@@ -63,4 +64,5 @@ Every PR, oldest first (merge date). Add one line per PR; never remove lines.
 - #23 (2026-12-07): level up to Cleric 7.
 - #24 (2026-12-07): prepare caps per level; clearer Prepared Today.
 - #25 (2026-12-07): `CLAUDE.md` suggest a new session with a handoff prompt.
-- #26: `STATE.md` with full history; rule to keep it updated.
+- #26 (2026-12-07): `STATE.md` with full history; rule to keep it updated.
+- #27: #26 merge date; handoff prompt complete (no placeholders) with a descriptive branch name.

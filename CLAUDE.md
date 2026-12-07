@@ -28,10 +28,13 @@ Tell the user when it's time to start a new session, and give them a prompt to p
 
 Suggest it at a natural break (after a merge, or before starting the new topic), not in the middle of an unfinished change. First make sure the work is safe: committed, pushed, and the PR merged or its state stated.
 
+Before writing the handoff prompt, ask the user what they want to work on next (if they haven't said), so the prompt is complete. It must be ready to paste and send as is: no placeholders like `[what you want to work on]`.
+
 The handoff prompt goes in a code block so it's easy to copy. Keep it short, because `STATE.md` carries the details:
 
 - one line on the project, telling the new session to read `CLAUDE.md`, `README.md` and `STATE.md` first;
-- the next topic, with any decisions the user made about it that aren't in `STATE.md` yet.
+- the next topic, with any decisions the user made about it that aren't in `STATE.md` yet;
+- the branch to use, with a descriptive name for that topic (e.g. "Use branch `claude/nature-domain-spells` for this work."). Cloud sessions otherwise get an auto-named branch and may only push there; naming it in the prompt is the user's permission to use the descriptive one.
 
 ## Keeping STATE.md current
 
