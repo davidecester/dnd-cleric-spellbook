@@ -63,4 +63,4 @@ Every PR, oldest first (merge date). Add one line per PR; never remove lines.
 - #23 (2026-12-07): level up to Cleric 7.
 - #24 (2026-12-07): prepare caps per level; clearer Prepared Today.
 - #25 (2026-12-07): `CLAUDE.md` suggest a new session with a handoff prompt.
-- #26: `STATE.md` with full history; rule to keep it updated.
+- #26 (2026-12-07): `STATE.md` with full history; rule to keep it updated.
